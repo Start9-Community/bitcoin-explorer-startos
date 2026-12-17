@@ -69,7 +69,7 @@ export const configure = sdk.Action.withInput(
       BTCEXP_SLOW_DEVICE_MODE: input.intensive ? 'false' : 'true',
       BTCEXP_PRIVACY_MODE: input.privacy ? 'true' : 'false',
       BTCEXP_NO_RATES: input.rates ? 'false' : 'true',
-      BTCEXP_REDIS_URL: input.redis ? redisUrl : undefined,
+      BTCEXP_REDIS_URL: input.redis ? redisUrl : '',
     })
   },
 )
