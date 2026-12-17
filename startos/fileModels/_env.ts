@@ -17,10 +17,10 @@ const shape = z
     BTCEXP_BITCOIND_COOKIE: z.literal(cookiePath).catch(cookiePath),
     BTCEXP_HOST: z.literal('0.0.0.0').catch('0.0.0.0'),
     BTCEXP_PORT: z.literal(`${uiPort}`).catch(`${uiPort}`),
-    BTCEXP_SLOW_DEVICE_MODE: z.enum(['true', 'false']).optional().catch('true'),
-    BTCEXP_PRIVACY_MODE: z.enum(['true', 'false']).optional().catch('false'),
-    BTCEXP_NO_RATES: z.enum(['true', 'false']).optional().catch('true'),
-    BTCEXP_REDIS_URL: z.literal(redisUrl).optional().catch(redisUrl),
+    BTCEXP_SLOW_DEVICE_MODE: z.enum(['true', 'false']).catch('true'),
+    BTCEXP_PRIVACY_MODE: z.enum(['true', 'false']).catch('false'),
+    BTCEXP_NO_RATES: z.enum(['true', 'false']).catch('true'),
+    BTCEXP_REDIS_URL: z.enum([redisUrl, '']).catch(redisUrl),
   })
   .catchall(z.string())
 
