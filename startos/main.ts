@@ -77,7 +77,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
     { imageId: 'explorer' },
     sdk.Mounts.of()
       .mountVolume({
-        volumeId: 'main',
+        volume: sdk.volumes.main,
         mountpoint: '/root/.config/btc-rpc-explorer.env',
         subpath: '.env',
         type: 'file',
